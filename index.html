@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيد ميلاد آية</title>
+<meta name="claude:search" content="صفحة عيد ميلاد لآية بعدّاد تنازلي حتى 21 جوان. فيها دخلة فخمة بستائر، وصندوق هدية لا يُفتح إلا يوم العيد. ألوان ليلية بنفسجية مع ذهبي ووردي.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#17041f;--plum:#3a0a4a;--rose:#ff3d8a;--gold:#f8ca68;--aqua:#42ead8;--cream:#fff4e2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(ellipse at 50% 0,#6a1270 0,var(--plum) 30%,var(--night) 75%) fixed var(--night);color:var(--cream);font-family:Tajawal,sans-serif;text-align:center;min-height:100vh;overflow-x:hidden;line-height:1.7}
+h1,h2,.ruqaa{font-family:'Aref Ruqaa',serif}
+.gold{background:linear-gradient(100deg,#b8862b,#fff0b8,#f8ca68,#fff7d6,#b8862b);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#intro{position:fixed;inset:0;z-index:10;display:grid;place-items:center}
+.curtain{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#4b0630 0,#a10f5c 28px,#4b0630 56px);transition:transform 1.6s cubic-bezier(.7,0,.25,1)}
+.curtain.r{right:0;border-left:3px solid var(--gold)}.curtain.l{left:0;border-right:3px solid var(--gold)}
+.invite{position:relative;width:min(86vw,380px);padding:38px 22px;background:rgba(23,4,31,.93);border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:7px;border-radius:180px 180px 14px 14px;transition:opacity .5s,transform .5s}
+.invite h2{font-size:5rem;line-height:1.4}
+.btn{margin-top:18px;border:0;border-radius:40px;padding:13px 38px;font:700 1.1rem Tajawal,sans-serif;color:var(--night);background:linear-gradient(120deg,#fff0b8,var(--gold),#d99a2b);cursor:pointer;box-shadow:0 0 28px rgba(248,202,104,.55)}
+#intro.open{pointer-events:none;visibility:hidden;transition:visibility 0s 1.7s}
+#intro.open .r{transform:translateX(101%)}#intro.open .l{transform:translateX(-101%)}
+#intro.open .invite{opacity:0;transform:scale(.85)}
+</style>
+<div id="intro">
+  <div class="curtain r"></div><div class="curtain l"></div>
+  <div class="invite">
+    <p>✦ دعوة خاصة جداً ✦</p>
+    <h2 class="gold">آية</h2>
+    <p>هذه الصفحة صُنعت لكِ وحدكِ</p>
+    <button class="btn" id="enter">ادخلي 👑</button>
+  </div>
+</div>
+
+<style>
+header{padding:56px 16px 10px}
+header h1{font-size:clamp(3rem,15vw,6rem);line-height:1.45}
+header p{color:var(--aqua);font-size:1.15rem}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:520px;margin:28px auto;padding:0 14px}
+.unit{padding:16px 2px;border-radius:60px 60px 14px 14px;border:1.5px solid var(--gold);background:linear-gradient(160deg,rgba(255,61,138,.35),rgba(66,234,216,.14));box-shadow:0 8px 30px rgba(255,61,138,.25)}
+.unit b{display:block;font-size:clamp(1.8rem,8vw,3rem);font-variant-numeric:tabular-nums}
+.unit span{color:var(--gold)}
+.note{max-width:440px;margin:0 auto;padding:0 20px;font-size:1.1rem}
+</style>
+<header>
+  <p id="kicker">كم بقي على يومكِ؟</p>
+  <h1 class="gold" id="title">عيد ميلاد آية</h1>
+  <p>21 جوان 🎂</p>
+</header>
+<div class="count">
+  <div class="unit"><b id="d">--</b><span>يوم</span></div>
+  <div class="unit"><b id="h">--</b><span>ساعة</span></div>
+  <div class="unit"><b id="m">--</b><span>دقيقة</span></div>
+  <div class="unit"><b id="s">--</b><span>ثانية</span></div>
+</div>
+<p class="note" id="note">كل ثانية تمر تقرّبنا من أحلى يوم ✨</p>
+
+<style>
+.gift{margin:70px auto 0;padding:0 16px;max-width:480px}
+.gift h2{font-size:2.2rem;color:var(--gold)}
+#box{position:relative;display:block;width:190px;height:180px;margin:90px auto 14px;background:none;border:0;cursor:pointer}
+.base,.lid{position:absolute;background:linear-gradient(135deg,#ff5fa2,#c3105f);border:2px solid var(--gold)}
+.base{left:12px;right:12px;bottom:0;height:125px;border-radius:0 0 14px 14px}
+.lid{left:0;right:0;top:18px;height:42px;border-radius:9px;z-index:1;transition:transform .9s cubic-bezier(.3,1.6,.5,1)}
+.base::after,.lid::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:28px;margin-left:-14px;background:linear-gradient(90deg,#d99a2b,#fff0b8,#d99a2b)}
+.bow{position:absolute;top:-38px;left:0;right:0;font-size:2.6rem;z-index:2}
+.lock{position:absolute;left:0;right:0;bottom:38px;z-index:3;font-size:2.4rem}
+#box.shake{animation:shake .5s}
+@keyframes shake{20%,60%{transform:rotate(-7deg)}40%,80%{transform:rotate(7deg)}}
+#box.opened .lid{transform:translate(45px,-70px) rotate(28deg)}
+#box.opened .lock{display:none}
+#msg{min-height:2em;color:var(--aqua)}
+#letter{display:none;margin-top:14px;padding:28px 22px;background:var(--cream);color:#4b0630;border:3px double #c9962f;border-radius:16px;font-size:1.15rem;white-space:pre-line}
+</style>
+<section class="gift">
+  <h2>🎁 صندوق المفاجأة</h2>
+  <p>لا يُفتح إلا يوم 21 جوان</p>
+  <button id="box" aria-label="صندوق المفاجأة">
+    <span class="lid"><span class="bow">🎀</span></span>
+    <span class="base"></span>
+    <span class="lock">🔒</span>
+  </button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="letter"></div>
+</section>
+
+<style>
+footer{margin-top:80px;padding:30px 16px 50px;border-top:1px solid rgba(248,202,104,.35)}
+footer .sig{font-size:3.6rem;display:inline-block;transform:rotate(-5deg);padding:0 14px}
+footer i{display:block;width:150px;height:2px;margin:0 auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+</style>
+<footer>
+  <p>مع أجمل الأمنيات</p>
+  <span class="ruqaa sig gold">محنك</span><i></i>
+</footer>
+<canvas id="fx"></canvas>
+
+<script>
+const $=id=>document.getElementById(id);
+const LETTER="أنا الحاج تاع 01/01/2027 ✍️\n\nمعلاباليش إذا رانا نهدرو، بصح فوالا: عيد ميلاد سعيد 🎉\nإن شاء الله تكوني بخير دايماً ودايماً، وتكوني ناجحة في حياتك.\n\nوإذا ما راناش نهدرو، إن شاء الله يجي يوم نشوفك فيه من أرقى المراتب في الجزائر، وتكوني حققتي حلم السفر تاعك. 💛";
+const isDay=()=>{const n=new Date();return n.getMonth()===5&&n.getDate()===21};
+let wasDay=null;
+function tick(){
+  const now=new Date(), day=isDay();
+  let t=new Date(now.getFullYear(),5,21);
+  if(now>t) t=new Date(now.getFullYear()+1,5,21);
+  let s=day?0:Math.ceil((t-now)/1000);
+  const v={d:Math.floor(s/86400),h:Math.floor(s/3600)%24,m:Math.floor(s/60)%60,s:s%60};
+  for(const k in v)$(k).textContent=String(v[k]).padStart(2,"0");
+  if(day!==wasDay){
+    wasDay=day;
+    $("kicker").textContent=day?"وصل اليوم المنتظر!":"كم بقي على يومكِ؟";
+    $("title").textContent=day?"عيد ميلاد سعيد آية":"عيد ميلاد آية";
+    $("note").textContent=day?"اليوم يومكِ، افتحي صندوقكِ 🎉":"كل ثانية تمر تقرّبنا من أحلى يوم ✨";
+    document.querySelector(".lock").textContent=day?"✨":"🔒";
+    $("msg").textContent=day?"اضغطي على الصندوق":"";
+    if(!day){$("box").classList.remove("opened");$("letter").style.display="none";$("letter").textContent=""}
+    else burst();
+  }
+}
+$("box").onclick=()=>{
+  const b=$("box");
+  if(!isDay()){
+    b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");
+    $("msg").textContent="صبراً يا آية 😄 الصندوق مقفل حتى 21 جوان";
+    return;
+  }
+  b.classList.add("opened");$("msg").textContent="";
+  $("letter").textContent=LETTER;$("letter").style.display="block";burst();
+};
+const c=$("fx"),x=c.getContext("2d");let P=[],run=false;
+function burst(){
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  c.width=innerWidth;c.height=innerHeight;
+  const col=["#ff3d8a","#f8ca68","#42ead8","#fff4e2","#b56cff"];
+  for(let i=0;i<170;i++)P.push({x:c.width/2,y:c.height*.45,vx:(Math.random()-.5)*13,vy:-Math.random()*13-2,c:col[i%5],r:Math.random()*6+4,a:Math.random()*6});
+  if(!run){run=true;draw()}
+}
+function draw(){
+  x.clearRect(0,0,c.width,c.height);
+  P=P.filter(p=>p.y<c.height+20);
+  for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.22;p.vx*=.99;p.a+=.15;
+    x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()}
+  if(P.length)requestAnimationFrame(draw);else run=false;
+}
+$("enter").onclick=()=>{$("intro").classList.add("open");setTimeout(burst,700)};
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
